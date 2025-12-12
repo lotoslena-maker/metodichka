@@ -1,0 +1,16 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor/system files
+.DS_Store
+Thumbs.db
+
+# Generated documents
+outputs/
